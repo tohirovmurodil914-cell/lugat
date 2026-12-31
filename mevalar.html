@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mevalar lug'ati</title>
+</head>
+<body>
+
+<header>
+    <a href="categories.html" class="back">⬅ Orqaga</a>
+    <h1>🍎 Mevalar lug'ati</h1>
+    <p>Inglizcha - O'zbekcha - Ruscha</p>
+</header>
+
+<div class="search-box">
+    <input type="text" id="searchInput" placeholder="🔍 Meva qidirish...">
+</div>
+
+<div class="container">
+
+    <div class="word-card">
+        <img src="images/apple.png" alt="Apple">
+        <h2>Apple</h2>
+        <p>🇺🇿 Olma</p>
+        <p>🇷🇺 Яблоко</p>
+        <p class="pronunciation">Talaffuzi: Eppl</p>
+    </div>
+
+    <div class="word-card">
+        <img src="images/banana.png" alt="Banana">
+        <h2>Banana</h2>
+        <p>🇺🇿 Banan</p>
+        <p>🇷🇺 Банан</p>
+        <p class="pronunciation">Talaffuzi: Bənana</p>
+    </div>
+
+    <div class="word-card">
+        <img src="images/orange.png" alt="Orange">
+        <h2>Orange</h2>
+        <p>🇺🇿 Apelsin</p>
+        <p>🇷🇺 Апельсин</p>
+        <p class="pronunciation">Talaffuzi: Orinj</p>
+    </div>
+
+    <div class="word-card">
+        <img src="images/strawberry.png" alt="Strawberry">
+        <h2>Strawberry</h2>
+        <p>🇺🇿 Qulupnay</p>
+        <p>🇷🇺 Клубника</p>
+        <p class="pronunciation">Talaffuzi: Stroberi</p>
+    </div>
+
+    <div class="word-card">
+        <img src="images/grapes.png" alt="Grapes">
+        <h2>Grapes</h2>
+        <p>🇺🇿 Uzum</p>
+        <p>🇷🇺 Виноград</p>
+        <p class="pronunciation">Talaffuzi: Greyps</p>
+    </div>
+
+    <div class="word-card">
+        <img src="images/mango.png" alt="Mango">
+        <h2>Mango</h2>
+        <p>🇺🇿 Mango</p>
+        <p>🇷🇺 Манго</p>
+        <p class="pronunciation">Talaffuzi: Mengo</p>
+    </div>
+
+</div>
+
+<script>
+const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("input", function() {
+    let search = this.value.toLowerCase();
+
+    let cards = document.querySelectorAll(".word-card");
+
+    cards.forEach(function(card) {
+        let text = card.innerText.toLowerCase();
+
+        card.style.display = text.includes(search) ? "block" : "none";
+    });
+});
+</script>
+
+</body>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    font-family: Arial, sans-serif;
+    background: #f0f8ff;
+    text-align: center;
+}
+
+header {
+    background: linear-gradient(135deg, #4facfe, #00c853);
+    color: white;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+.back {
+    display: inline-block;
+    background: white;
+    color: #16834a;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.search-box {
+    margin: 30px auto;
+}
+
+.search-box input {
+    width: 90%;
+    max-width: 500px;
+    padding: 16px;
+    border: 2px solid #4facfe;
+    border-radius: 15px;
+    font-size: 17px;
+    outline: none;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.word-card {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.word-card:hover {
+    transform: translateY(-7px);
+}
+
+.word-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+}
+
+.word-card h2 {
+    color: #16834a;
+}
+
+.word-card p {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.pronunciation {
+    color: #777;
+    font-size: 14px !important;
+}
+
+@media(max-width: 750px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 480px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</html>
