@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hayvonlar lug'ati</title>
+</head>
+<body>
+
+<h1>🐾 Hayvonlar lug'ati</h1>
+<a href="categories.html">⬅ Kategoriyalarga qaytish</a>
+
+<div class="search-box">
+    <input type="text" id="searchInput" placeholder="🔍 Hayvon qidirish...">
+</div>
+
+<div class="container">
+
+    <div class="word-card">
+        <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=400" alt="Cat">
+        <h3>Cat</h3><p>O'zbekcha: Mushuk</p><p>Ruscha: Кошка</p>
+    </div>
+
+    <div class="word-card">
+        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=400" alt="Dog">
+        <h3>Dog</h3><p>O'zbekcha: It</p><p>Ruscha: Собака</p>
+    </div>
+
+    <div class="word-card">
+        <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=400" alt="Lion">
+        <h3>Lion</h3><p>O'zbekcha: Sher</p><p>Ruscha: Лев</p>
+    </div>
+
+    <div class="word-card">
+        <img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?w=400" alt="Elephant">
+        <h3>Elephant</h3><p>O'zbekcha: Fil</p><p>Ruscha: Слон</p>
+    </div>
+
+    <div class="word-card">
+        <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=400" alt="Rabbit">
+        <h3>Rabbit</h3><p>O'zbekcha: Quyon</p><p>Ruscha: Кролик</p>
+    </div>
+
+    <div class="word-card">
+        <img src="https://images.unsplash.com/photo-1524024973431-2ad916746881?w=400" alt="Cow">
+        <h3>Cow</h3><p>O'zbekcha: Sigir</p><p>Ruscha: Корова</p>
+    </div>
+
+</div>
+
+<script>
+document.getElementById("searchInput").addEventListener("input", function() {
+    let search = this.value.toLowerCase();
+    document.querySelectorAll(".word-card").forEach(function(card) {
+        card.style.display = card.innerText.toLowerCase().includes(search) ? "block" : "none";
+    });
+});
+</script>
+
+</body>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f8f4;
+    margin: 0;
+    padding: 30px;
+    text-align: center;
+}
+h1 { color: #237a43; }
+a { color: #237a43; text-decoration: none; display: inline-block; margin: 15px; }
+.search-box { margin: 25px; }
+.search-box input {
+    width: 80%; max-width: 450px; padding: 15px;
+    border: 2px solid #4CAF50; border-radius: 10px; font-size: 17px;
+}
+.container {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 25px; max-width: 1100px; margin: auto;
+}
+.word-card {
+    background: white; padding: 15px; border-radius: 15px;
+    box-shadow: 0 3px 10px #ccc;
+}
+.word-card img {
+    width: 100%; height: 180px; object-fit: cover; border-radius: 10px;
+}
+.word-card h3 { color: #237a43; }
+@media(max-width:700px) { .container { grid-template-columns: repeat(2,1fr); } }
+@media(max-width:450px) { .container { grid-template-columns: 1fr; } }
+</style>
+</html>
