@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oila lug'ati</title>
+</head>
+<body>
+
+<h1>👨‍👩‍👧‍👦 Oila lug'ati</h1>
+<a href="categories.html">⬅ Kategoriyalarga qaytish</a>
+
+<div class="search-box">
+    <input type="text" id="searchInput" placeholder="🔍 Oila so'zini qidirish...">
+</div>
+
+<div class="container">
+
+    <div class="word-card">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400" alt="Mother">
+        <h3>Mother</h3><p>O'zbekcha: Ona</p><p>Ruscha: Мама</p>
+    </div>
+
+    <div class="word-card">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400" alt="Father">
+        <h3>Father</h3><p>O'zbekcha: Ota</p><p>Ruscha: Папа</p>
+    </div>
+
+    <div class="word-card">
+        <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=400" alt="Family">
+        <h3>Family</h3><p>O'zbekcha: Oila</p><p>Ruscha: Семья</p>
+    </div>
+
+    <div class="word-card">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400" alt="Sister">
+        <h3>Sister</h3><p>O'zbekcha: Opa / Singil</p><p>Ruscha: Сестра</p>
+    </div>
+
+    <div class="word-card">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400" alt="Brother">
+        <h3>Brother</h3><p>O'zbekcha: Aka / Uka</p><p>Ruscha: Брат</p>
+    </div>
+
+    <div class="word-card">
+        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400" alt="Grandfather">
+        <h3>Grandfather</h3><p>O'zbekcha: Bobo</p><p>Ruscha: Дедушка</p>
+    </div>
+
+</div>
+
+<script>
+document.getElementById("searchInput").addEventListener("input", function() {
+    let search = this.value.toLowerCase();
+    document.querySelectorAll(".word-card").forEach(function(card) {
+        card.style.display = card.innerText.toLowerCase().includes(search) ? "block" : "none";
+    });
+});
+</script>
+
+</body>
+<style>
+body { font-family: Arial,sans-serif; background: #f1f8f4; margin: 0; padding: 30px; text-align: center; }
+h1 { color: #237a43; }
+a { color: #237a43; text-decoration: none; display: inline-block; margin: 15px; }
+.search-box { margin: 25px; }
+.search-box input { width: 80%; max-width: 450px; padding: 15px; border: 2px solid #4CAF50; border-radius: 10px; font-size: 17px; }
+.container { display: grid; grid-template-columns: repeat(3,1fr); gap: 25px; max-width: 1100px; margin: auto; }
+.word-card { background: white; padding: 15px; border-radius: 15px; box-shadow: 0 3px 10px #ccc; }
+.word-card img { width: 100%; height: 180px; object-fit: cover; border-radius: 10px; }
+.word-card h3 { color: #237a43; }
+@media(max-width:700px) { .container { grid-template-columns: repeat(2,1fr); } }
+@media(max-width:450px) { .container { grid-template-columns: 1fr; } }
+</style>
+</html>
