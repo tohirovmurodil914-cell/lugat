@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kategoriyalar</title>
+</head>
+
+<body>
+
+<section class="categories">
+
+    <h1>Kategoriyalar</h1>
+    <p>O‘zingizga kerakli so‘zlar kategoriyasini tanlang</p>
+
+    <div class="category-container">
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=400">
+            <h2>Mevalar</h2>
+            <p>Apple, Banana, Orange...</p>
+            <a href="mevalar.html">Ko‘rish</a>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=400">
+            <h2>Hayvonlar</h2>
+            <p>Cat, Dog, Lion...</p>
+            <a href="hayvonlar.html">Ko‘rish</a>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400">
+            <h2>Ta'lim</h2>
+            <p>Book, School, Teacher...</p>
+            <a href="talim.html">Ko‘rish</a>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=400">
+            <h2>Texnologiya</h2>
+            <p>Computer, Phone, Internet...</p>
+            <a href="texnologiya.html">Ko‘rish</a>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400">
+            <h2>Tabiat</h2>
+            <p>Tree, Flower, River...</p>
+            <a href="tabiat.html">Ko‘rish</a>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=400">
+            <h2>Oila</h2>
+            <p>Mother, Father, Sister...</p>
+            <a href="oila.html">Ko‘rish</a>
+        </div>
+
+    </div>
+</section>
+
+</body>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+}
+
+.categories {
+    padding: 40px;
+    text-align: center;
+}
+
+.categories h1 {
+    font-size: 35px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.categories > p {
+    color: #666;
+    font-size: 17px;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.category-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #ddd;
+    padding-bottom: 20px;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-7px);
+}
+
+.category-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.category-card h2 {
+    color: #222;
+    margin: 15px 0 10px;
+}
+
+.category-card p {
+    color: #666;
+    margin-bottom: 18px;
+}
+
+.category-card a {
+    display: inline-block;
+    background: #2878e8;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+.category-card a:hover {
+    background: #1556b5;
+}
+
+@media (max-width: 700px) {
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .category-container {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+</html>
